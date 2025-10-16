@@ -1,0 +1,11 @@
+.kapitalizm{
+    text-transform: capitalize;
+}
+
+.supercase{
+    text-transform: uppercase;
+}
+
+.slabycase{
+    text-transform: lowercase;
+}
